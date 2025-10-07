@@ -3,7 +3,7 @@ import AboutCompiler from './Pages/About';
 import ContactCompiler from './Pages/Contact';
 import HomeCompiler from './Pages/Home';
 // import NavbarCompiler from './Components/Navbar';
-import ProjectCompiler from './Pages/Project';
+// import ProjectCompiler from './Pages/Project';
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { Link } from 'react-router-dom';
 
@@ -16,7 +16,7 @@ function App() {
             <li className='portfol'>Portfolio</li> <div className='nav-item'>
         <Link className='nav-bar' to="/">Home</Link>
         <Link className='nav-bar' to="/about">About</Link>
-        <Link className='nav-bar' to="/project">Project</Link>
+        {/* <Link className='nav-bar' to="/project">Project</Link> */}
         <Link className='nav-bar' to="/contact">Contact</Link></div>
       </nav>
       
@@ -24,7 +24,7 @@ function App() {
         <Route path="/" element={<HomeCompiler />} />
         <Route path="/about" element={<AboutCompiler />} />
         <Route path="/contact" element={<ContactCompiler />} />
-        <Route path="/project" element={<ProjectCompiler />}/>
+        {/* <Route path="/project" element={<ProjectCompiler />}/> */}
       </Routes>
     </Router>
 

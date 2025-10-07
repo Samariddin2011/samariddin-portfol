@@ -1,7 +1,7 @@
 import React from 'react'
 import "./Pages.css"
 import { useRef } from 'react'
-import home from "../assets/home_bg.mp4"
+import home from "../assets/about_bg.mp4"
 import { useEffect, useState } from "react";
 
         

@@ -57,8 +57,8 @@ const ContactCompiler = () => {
       />
         <div class="meta-item1"> Kashkadarya, Uzbekistan</div>
         <div class="socials">
-          <a href="https://t.me/Full_Stack_Devoloper_2011">Telegram</a>
-          <a href="https://www.instagram.com/_samar1dd1n_o1.11_/#">Instagram</a>
+          <a href="https://t.me/Krasavcik_11">Telegram</a>
+          <a href="https://www.instagram.com/_samar1dd1n_2011___/#">Instagram</a>
           <a href="/">Email</a> 
         </div>
       </div>

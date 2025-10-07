@@ -118,10 +118,88 @@
 .section1 h1 {
     font-size: 50px;
 }
-@media (max-width:768px){
-  .section1{grid-template-columns:1fr;padding:18px}
-   .title1{font-size:1.3rem}
+@media screen and (max-width: 576px) {
+  .header1 {
+    overflow: hidden;
+  }
+
+  .video-home video {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .section1 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .title1 {
+    transform: none !important;
+    width: 100% !important;
+    padding: 10px;
+  }
+
+  .title1 h1 {
+    font-size: 20px;
+    line-height: 1.3;
+  }
+
+  .title1 h2 {
+    font-size: 18px;
+  }
+
+  .title1 p {
+    font-size: 14px;
+  }
+
+  .pulse {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .logo {
+    width: 120px;
+    height: auto;
+    margin-top: 15px;
+  }
 }
+
+/* Planshetlar (576px - 991px oralig‘i) */
+@media screen and (min-width: 577px) and (max-width: 991px) {
+  .section1 {
+    padding: 40px;
+    text-align: center;
+  }
+
+  .title1 {
+    transform: none !important;
+    width: 80% !important;
+    margin: 0 auto;
+  }
+
+  .title1 h1 {
+    font-size: 26px;
+  }
+
+  .title1 h2 {
+    font-size: 22px;
+  }
+
+  .title1 p {
+    font-size: 16px;
+  }
+
+  .logo {
+    width: 150px;
+    margin-top: 20px;
+  }
+}
+
 /* About style */
 .second-section {
     margin-left: 100px;
@@ -129,16 +207,16 @@
     margin-top: 150px;
     animation:cardEnter .6s cubic-bezier(.2,.9,.2,1) both
 }
-   /* ---------- Background video & animated gradient ---------- */
+   
     .video-about{position:fixed;inset:0;z-index:-1;}
     .video-about video{
-       position: fixed; /* yoki absolute */
+       position: fixed; 
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover; /* videoni ekran o‘lchamiga moslab kesadi */
-  z-index: -1; /* orqa fon bo‘lishi uchun */
+  object-fit: cover; 
+  z-index: -1; 
     }
     .bg-overlay{
       position:fixed;
@@ -190,7 +268,7 @@
 }
 
 .truck-btn:hover {
-  background: linear-gradient(135deg, rgb(224, 53, 22));
+  background: linear-gradient(135deg, rgb(69, 7, 241));
   box-shadow: 0 12px 25px rgba(6, 25, 199, 0.6);
   transform: scale(1.05);
 }
@@ -236,6 +314,7 @@
     display: flex;
     justify-content: space-around;
     cursor: pointer;
+    margin-left: -18px;
 }
 .img-size img {
     height: 64px;
@@ -276,6 +355,7 @@
     display: flex;
     justify-content: space-around;
     transform: translateY(-70px);
+    margin-left: -23px;
 }
 .img-sizee img {
     height: 64px;
@@ -388,7 +468,7 @@
 
 
 /* Project style */
-.project {
+/* .project {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -485,4 +565,4 @@
 }
 .text h4 {
   margin-left: 30px;
-}
+} */
